@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Controle de Gastos - Fim de Ano</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="bg-overlay"></div>
+
+  <div class="app-container">
+    <header class="topo">
+      <div class="logo-area">
+        <img 
+          src="https://media.istockphoto.com/id/455438965/pt/vetorial/homem-sem-dinheiro.jpg?s=1024x1024&w=is&k=20&c=hyiJGEgKl8SwZslIc8sG4r36mkuyLPYLoKf0gACR-co=" 
+          alt="Logo sem dinheiro" 
+          class="logo-img"
+        >
+        <div>
+          <h1>Controle de Gastos – Fim de Ano</h1>
+          <p class="subtitulo">Calculadora pra salvar seu 13º antes do Baile Moiar</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="conteudo">
+      <!-- DADOS DO USUÁRIO -->
+      <section class="card">
+        <h2>Seus dados</h2>
+        <div class="form-grid">
+          <div class="campo">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" placeholder="Ex: Raul ,mc, Matue ..." />
+          </div>
+
+          <div class="campo">
+            <label for="salario">Salário (R$)</label>
+            <input type="number" id="salario" placeholder="Ex: 2500" min="0" step="0.01">
+          </div>
+
+          <div class="campo">
+            <label for="decimo">13º salário (R$)</label>
+            <input type="number" id="decimo" placeholder="Ex: 2500" min="0" step="0.01">
+          </div>
+
+          <div class="campo">
+            <label for="extras">Extras de fim de ano (R$)</label>
+            <input type="number" id="extras" placeholder="bico, hora extra, pix da minas..." min="0" step="0.01">
+          </div>
+        </div>
+      </section>
+
+      <!-- DESPESAS -->
+      <section class="card">
+        <h2>Despesas de fim de ano</h2>
+        <p class="texto-menor">Ceia, presente, rolê, roupa nova, viagem... coloca tudo aqui.</p>
+
+        <div class="despesa-form">
+          <input type="text" id="descDespesa" placeholder="Descrição (ex: Ceia de Natal)" />
+          <input type="number" id="valorDespesa" placeholder="Valor (R$)" min="0" step="0.01" />
+          <button id="btnAdicionar">Adicionar despesa</button>
+        </div>
+
+        <ul id="listaDespesas" class="lista-despesas">
+          <!-- Itens adicionados via JS -->
+        </ul>
+
+        <div class="totais">
+          <span>Total de despesas:</span>
+          <span id="totalDespesas">R$ 0,00</span>
+        </div>
+      </section>
+
+      <!-- RESULTADO -->
+      <section class="card destaque">
+        <h2>Resultado geral</h2>
+
+        <div class="resumo-grid">
+          <div>
+            <p>Renda total (salário + 13º + extras)</p>
+            <strong id="rendaTotal">R$ 0,00</strong>
+          </div>
+          <div>
+            <p>Despesas</p>
+            <strong id="resumoDespesas">R$ 0,00</strong>
+          </div>
+          <div>
+            <p>Saldo</p>
+            <strong id="saldoFinal">R$ 0,00</strong>
+          </div>
+          <div>
+            <p>Percentual gasto</p>
+            <strong id="percentualGasto">0%</strong>
+          </div>
+        </div>
+
+        <button id="btnCalcular" class="btn-principal">Calcular situação</button>
+
+        <div id="mensagemZona" class="mensagem-zona">
+          <!-- Mensagem zoando / elogiando via JS -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p>Fim de ano chega pesado, mas quem controla a carteira é você, não o rolê. Bora fazer o dinheiro durar, parça
+        @Raul.2025
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
+
